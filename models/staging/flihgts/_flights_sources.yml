@@ -1,0 +1,35 @@
+sources:
+  - name: demo_src
+    description: Данные из БД аэропортов
+    tables: 
+      - name: aircrafts
+        description: Модели самолетов
+        columns:
+          - name: aircraft_code
+            description: Код модели самолета
+          - name: model
+            description: Название модели самолета
+          - name: range
+            description: Неизвестное поле
+      - name: airports
+        description: Аэропорты
+        columns:
+          - name: airport_code
+            description: Код аэропорта
+          - name: airport_name
+            description: Название аэропорта
+          - name: city
+            description: Город аэропорта
+          - name: coordinates
+            description: Координаты аэропорта
+          - name: timezone
+            description: Временная зона аэропорта
+      - name: seats
+        description: Места в самолетах
+        columns:
+          - name: aircraft_code
+            description: Код модели самолета
+          - name: seat_no
+            description: Посадочное место
+          - name: fare_conditions
+            description: Класс места
